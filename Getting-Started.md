@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eIPC â€” Secure Inter-Process Communication
+eIPC — Secure Inter-Process Communication
 
 ## First steps
 

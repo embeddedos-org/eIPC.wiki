@@ -2,7 +2,7 @@
 
 ## What is `eIPC`?
 
-eIPC â€” Secure Inter-Process Communication
+eIPC — Secure Inter-Process Communication
 
 ## Which branch does this wiki describe?
 
